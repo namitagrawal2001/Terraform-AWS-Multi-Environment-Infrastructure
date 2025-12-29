@@ -110,15 +110,4 @@ DevOps Enthusiast | Terraform | AWS
 This project is for learning and demonstration purposes.
 
 
----
-
-## ✅ Next steps (strongly recommended)
-
-Agar chaho to main:
-- Resume ke **2 strong bullet points**
-- LinkedIn post caption
-- Architecture diagram text
-- README ko aur short / interview-focused bana doon
-
-Bas bolo 👍
 
